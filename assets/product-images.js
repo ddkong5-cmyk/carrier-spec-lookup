@@ -35,18 +35,19 @@
       var caption = escapeHtml(photo.caption || '제품 사진');
       var page = escapeHtml(String(photo.page || ''));
       var representative = photo.representative !== false;
-      var label = representative ? '카탈로그 제품군 대표 이미지' : '카탈로그 제품 이미지';
+      var label = escapeHtml(photo.label || (representative ? '카탈로그 제품군 대표 이미지' : '카탈로그 제품 이미지'));
+      var attribution = photo.sourceUrl ? '<a href="' + escapeHtml(photo.sourceUrl) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(photo.sourceText || '이미지 출처') + '</a>' : (page ? '카탈로그 PDF ' + page + '쪽' : '2026년 하반기 종합 카탈로그');
       return '<figure class="product-photo">' +
         '<a class="product-photo-link" href="' + source + '" target="_blank" rel="noopener noreferrer" aria-label="' + caption + ' 원본 이미지 새 창에서 보기">' +
           '<img src="' + source + '" alt="' + escapeHtml(model) + ' — ' + caption + ' (' + label + ')" loading="lazy" decoding="async">' +
           '<span class="product-photo-error">이미지를 불러오지 못했습니다</span>' +
         '</a>' +
-        '<figcaption>' + caption + '<br>' + label + (page ? ' · PDF ' + page + '쪽' : '') + '</figcaption>' +
+        '<figcaption>' + caption + '<br>' + label + '<br>' + attribution + '</figcaption>' +
       '</figure>';
     }).join('');
     return '<section class="product-visual" aria-label="제품 사진">' +
       '<p class="product-visual-title">제품 사진</p><div class="product-gallery">' + gallery + '</div>' +
-      '<p class="product-visual-note">출처: 2026년 하반기 캐리어 종합 카탈로그. 실제 제품의 외관·색상·로고는 모델과 생산 시기에 따라 다를 수 있습니다. 사진을 누르면 원본을 볼 수 있습니다.</p>' +
+      '<p class="product-visual-note">이미지 출처는 각 사진 설명을 참고해 주세요. 단종 모델의 대체 참고 이미지는 외관이 실제 모델과 다를 수 있습니다. 사진을 누르면 원본을 볼 수 있습니다.</p>' +
     '</section>';
   }
 
