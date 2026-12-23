@@ -18,3 +18,7 @@
 4. 배포가 완료되면 주소는 `https://ddkong5-cmyk.github.io/carrier-spec-lookup/`입니다.
 
 저장소 링크: https://github.com/ddkong5-cmyk/carrier-spec-lookup
+
+## 제품 사진
+
+제공된 2026년 하반기 캐리어 종합 카탈로그에서 추출한 40개 사진 파일을 기존 98개 모델 항목에 연결했습니다. 공용 사진은 제품군 대표 이미지로 표시됩니다. 원본 스펙 값은 변경하지 않았습니다. 사진과 모델 연결은 `assets/model-images.js`에서 관리하며 `assets/product-images/`에 사진 파일을 저장합니다.

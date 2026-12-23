@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>캐리어 스펙 조회</title>
+<link rel="stylesheet" href="assets/product-images.css">
+<script src="assets/model-images.js"></script>
+<script src="assets/product-images.js"></script>
 <style>
   :root {
     --ground: #F6F7F9;
@@ -415,6 +418,7 @@ function renderDetail(r) {
       </div>
       
     </div>
+    ${window.CarrierImages.render(r.model)}
     ${r.note ? `<div class="note">※ ${r.note}</div>` : ''}
 
     <div class="kpi-grid">
