@@ -9,3 +9,12 @@
 ## 주의
 
 저장소와 웹페이지가 공개되어 있으므로 `index.html`에 포함된 전체 데이터는 누구나 열람·복사할 수 있습니다. 일부 규격에는 원본 카탈로그와 보조 자료 대조 또는 추정에 관한 주석이 포함되어 있으니, 고객에게 공개해도 되는 내용인지 운영 전 확인하세요.
+
+## 최초 공개 설정
+
+1. 저장소의 **Settings → Pages**로 이동합니다.
+2. **Build and deployment**의 Source를 **Deploy from a branch**로 선택합니다.
+3. Branch를 **main**, 폴더를 **/(root)**로 선택하고 **Save**를 누릅니다.
+4. 배포가 완료되면 주소는 `https://ddkong5-cmyk.github.io/carrier-spec-lookup/`입니다.
+
+저장소 링크: https://github.com/ddkong5-cmyk/carrier-spec-lookup
